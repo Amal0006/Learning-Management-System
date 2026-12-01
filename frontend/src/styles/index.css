@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #FAF8F4;
+  --color-ivory-dark: #F2EFE9;
+  --color-navy: #0F1E36;
+  --color-navy-soft: #1E3356;
+  --color-cobalt: #1D4ED8;
+  --color-cobalt-hover: #1E40AF;
+  --color-slate-muted: #5B6472;
+  --color-border-warm: #E5E0D8;
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory);
+    color: var(--color-navy);
+  }
+
+  h1, h2, .font-editorial {
+    font-family: var(--font-serif);
+    letter-spacing: -0.01em;
+  }
+}
+
+.card-luxury {
+  background-color: #FFFFFF;
+  border: 1px solid var(--color-border-warm);
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 3px rgba(15, 30, 54, 0.04);
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.card-luxury:hover {
+  box-shadow: 0 6px 20px rgba(15, 30, 54, 0.06);
+}
