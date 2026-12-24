@@ -24,7 +24,7 @@ export default function LoginPage() {
       navigate(from || getRoleHome(user.role), { replace: true });
     } catch (err) {
       if (!err.response) {
-        setError('Cannot reach the API server. Ensure the backend is running on port 5000.');
+        setError('Cannot reach the API server. If the server is waking up, please wait 30 seconds and try again.');
       } else {
         setError(err.response?.data?.message || 'Unable to sign in. Please check your credentials.');
       }
